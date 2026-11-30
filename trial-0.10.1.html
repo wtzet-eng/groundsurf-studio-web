@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free geological interpretation and modelling. Open GroundSurf Studio in your browser or download a single offline HTML file.">
+  <title>GroundSurf Studio | Public Trial</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/trial.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="30" height="30"> GroundSurf Studio</a>
+    <nav aria-label="Main navigation"><a href="#examples">Examples</a><a href="trial/guide.html">Guide</a>
+      <a href="https://github.com/wtzet-eng/groundsurf-studio-web/issues">Give feedback</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <p class="release">0.10.1 Public Trial</p>
+        <h1>GroundSurf Studio</h1>
+        <p class="lede">Free geological interpretation and modelling.</p>
+        <p>Explore boreholes, interpret geological sections and build models you can trace back to their source evidence.</p>
+        <div class="actions">
+          <a class="button primary" href="trial/GroundSurf-Studio-0.10.1-trial.1-PORTABLE-OFFLINE.html">Open Studio</a>
+          <a class="button" href="trial/GroundSurf-Studio-0.10.1-trial.1-PORTABLE-OFFLINE.html" download>Download offline HTML</a>
+        </div>
+        <p class="quiet">No installation. No account. Geological data stays on your device.</p>
+        <p class="quiet">Free to use through 31 December 2027. <a href="trial/LICENSE-GROUNDSURF.txt">Public Trial licence</a></p>
+        <p class="quiet">1.45 MB · Tested in Chromium and Firefox on Ubuntu 24.04</p>
+      </div>
+      <figure>
+        <img src="trial/Named-horizon.png" alt="GroundSurf Studio showing named horizon contacts on four 3D borehole logs">
+        <figcaption>Named horizon contacts on original borehole logs</figcaption>
+      </figure>
+    </section>
+    <section id="examples" class="band">
+      <div>
+        <h2>Start with a synthetic project</h2>
+        <p>Open the example from <strong>Projects → Open complete project</strong>. Pick logged contacts, rebuild the saved horizons, and inspect a converted seismic interpretation.</p>
+      </div>
+      <ul class="links">
+        <li><a href="trial/Synthetic-project-continuity.zip" download>Download the practice project</a></li>
+        <li><a href="trial/Synthetic-project-continuity-completed.zip" download>Download the completed project</a></li>
+      </ul>
+    </section>
+    <section class="gallery" aria-label="Studio screenshots">
+      <figure><img src="trial/Horizon-geometry.png" alt="Studio reports accepted horizon realizations and their elevation ranges" loading="lazy">
+        <figcaption>Geometry uncertainty after reviewing a metric section pick</figcaption></figure>
+      <figure><img src="trial/Time-depth.png" alt="Studio compares seismic travel times with converted elevations and their velocity-related uncertainty" loading="lazy">
+        <figcaption>Seismic time–depth conversion with explicit assumptions</figcaption></figure>
+    </section>
+    <section class="band">
+      <div><h2>Desktop editions</h2><p>Use the browser or portable HTML while desktop release checks are underway. Native geostatistics workers and the local ParaView connection use the desktop edition and separate installations.</p></div>
+      <ul class="links">
+        <li><a href="trial/guide.html">Getting started and limitations</a></li>
+        <li><a href="trial/SHA256SUMS.txt">Release checksums</a></li>
+        <li><a href="trial/release-manifest.json">Release manifest</a></li>
+        <li><a href="preview/">Earlier public preview</a></li>
+      </ul>
+    </section>
+    <p class="notice">Experimental software. Geological models depend on the evidence, interpretation and modelling assumptions. Review results independently before using them for engineering decisions.</p>
+  </main>
+  <footer class="wrap"><a href="privacy/">Privacy</a><a href="trial/THIRD-PARTY-NOTICES.txt">Third-party notices</a><a href="trial/DATA-NOTICES.txt">Data credits</a>
+    <a href="https://github.com/wtzet-eng/groundsurf-studio-web/issues">Give feedback</a></footer>
+</body>
+</html>

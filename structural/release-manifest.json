@@ -1,0 +1,73 @@
+{
+  "format": "groundsurf-release-v1",
+  "version": "0.12.0-preview.2.4",
+  "commit": "f9fde7733297c88c44397633f00fd20aa1a04fad",
+  "scope": "Public browser preview; unchanged scientific code and CSP, licence scope updated for this release.",
+  "artifacts": [
+    {
+      "name": "DATA-NOTICES.txt",
+      "bytes": 525,
+      "sha256": "d8e844d0f6daba12bded101adc340dc157cc3c45530452d2660a08da2c0435f0"
+    },
+    {
+      "name": "Deep-basin-completed-project.zip",
+      "bytes": 8307,
+      "sha256": "5452888eedc38ab21ce55b5d0e56f6268a9482185476b46bf954d2b8300c3354"
+    },
+    {
+      "name": "Deep-basin-structural-project.zip",
+      "bytes": 7647,
+      "sha256": "998de7574c3cea65a04d2551903ce96914fc3b7c47d6b0da9dd8373ae9626322"
+    },
+    {
+      "name": "GroundSurf-Studio-0.12.0-preview2.4-PORTABLE-OFFLINE.html",
+      "bytes": 1914986,
+      "sha256": "094c0ed81592de89fad21bd711a771c7b36c63e77812f114e14856fc2e7de267"
+    },
+    {
+      "name": "GroundSurf-Studio-Structural-Geology-Thumbnail.jpg",
+      "bytes": 150998,
+      "sha256": "2001c32a8d4f30e12361f83d3b0b3da22f6ae4baf63dabab5441e4c6c972f6c5"
+    },
+    {
+      "name": "LICENSE-GROUNDSURF.txt",
+      "bytes": 1756,
+      "sha256": "9ae6a2a5a18900bd2f1a9174cc4a042cee372e6b067b6d5195267652c300bcbc"
+    },
+    {
+      "name": "METHODS.md",
+      "bytes": 6409,
+      "sha256": "a56aebf767b585caf0c5ec3f8bb75f5e16f82e3c663da5347a11d0540faa14d2"
+    },
+    {
+      "name": "Synthetic-crossing-fault-network.zip",
+      "bytes": 4371,
+      "sha256": "034844f8ff1b66151c397d931ca1be0bd0793a2d595caed2422fa2f96a0d2e71"
+    },
+    {
+      "name": "Synthetic-deep-boreholes.csv",
+      "bytes": 4973,
+      "sha256": "e8c0ac128b30718a2ae59e9958a247f5df5258c5468c1629022983b1ef69e244"
+    },
+    {
+      "name": "Synthetic-dipping-fault.zip",
+      "bytes": 4337,
+      "sha256": "90c36af55f8417a8cb2cfbf2cd9c96c2a968e65ec928b9ab453d3db5667b96c6"
+    },
+    {
+      "name": "Synthetic-fold-hypothesis.zip",
+      "bytes": 3855,
+      "sha256": "c2a564ade9f0e38d4a49b773fc332b85721ab02db582d9c2f595b7904915e34e"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 32116,
+      "sha256": "e51e9e57ec9f6c533cc48a72a7d51b1f4e2e8b675adaeb5e093a937f38044fb6"
+    },
+    {
+      "name": "guide.html",
+      "bytes": 3249,
+      "sha256": "d60604254b7ad9b920aa1fa8941c3061fa5e2db607c66c21e01e9ed26044397e"
+    }
+  ]
+}

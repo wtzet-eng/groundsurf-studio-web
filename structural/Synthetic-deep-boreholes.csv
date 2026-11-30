@@ -1,0 +1,46 @@
+borehole_id,x_m,y_m,collar_z_m,from_depth_m,to_depth_m,unit,source,crs,vertical_datum
+BH-01,500000,5800000,140,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-01,500000,5800000,140,30,290,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-01,500000,5800000,140,290,490,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-01,500000,5800000,140,490,770,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-01,500000,5800000,140,770,1040,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-02,501000,5800000,150,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-02,501000,5800000,150,30,345,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-02,501000,5800000,150,345,555,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-02,501000,5800000,150,555,820,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-02,501000,5800000,150,820,1080,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-03,502000,5800000,160,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-03,502000,5800000,160,30,400,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-03,502000,5800000,160,400,620,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-03,502000,5800000,160,620,870,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-03,502000,5800000,160,870,1120,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-04,502000,5800800,164,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-04,502000,5800800,164,30,392,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-04,502000,5800800,164,392,616,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-04,502000,5800800,164,616,866,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-04,502000,5800800,164,866,1124,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-05,501000,5800800,154,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-05,501000,5800800,154,30,337,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-05,501000,5800800,154,337,551,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-05,501000,5800800,154,551,816,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-05,501000,5800800,154,816,1084,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-06,500000,5800800,144,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-06,500000,5800800,144,30,282,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-06,500000,5800800,144,282,486,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-06,500000,5800800,144,486,766,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-06,500000,5800800,144,766,1044,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-07,500000,5801600,148,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-07,500000,5801600,148,30,274,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-07,500000,5801600,148,274,482,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-07,500000,5801600,148,482,762,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-07,500000,5801600,148,762,1048,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-08,501000,5801600,158,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-08,501000,5801600,158,30,329,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-08,501000,5801600,158,329,547,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-08,501000,5801600,158,547,812,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-08,501000,5801600,158,812,1088,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-09,502000,5801600,168,0,30,Surficial cover,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-09,502000,5801600,168,30,384,Upper mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-09,502000,5801600,168,384,612,Reservoir sandstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-09,502000,5801600,168,612,862,Lower mudstone,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
+BH-09,502000,5801600,168,862,1128,Carbonate,Synthetic teaching logs,EPSG:32633,Synthetic elevation datum
