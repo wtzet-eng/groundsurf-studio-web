@@ -42,3 +42,17 @@ footer { padding: 1.25rem 0; border-top: 1px solid #494949; }
   .hero, .band, .gallery { grid-template-columns: 1fr; }
   .top { gap: .5rem 1rem; }
 }
+
+.download-section { border-top: 1px solid #494949; padding: 2rem 0 2.4rem; }
+.platforms { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; margin-top: 1.5rem; }
+.platform { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; padding: 1.15rem; border: 1px solid #494949; border-radius: .4rem; min-width: 0; }
+.platform h3 { font-size: 1.25rem; font-weight: 600; margin: 0; }
+.platform p { color: #c6c5c1; font-size: .9rem; margin: 0 0 .4rem; }
+.platform small { color: #b6b6b3; font-size: .79rem; margin-top: auto; }
+.platform-status { display: block; font-size: .9rem; color: #c6c5c1; }
+.sub-download, .platform summary { font-size: .9rem; }
+.platform summary { cursor: pointer; }
+.package-list { font-size: .82rem; margin: .7rem 0; }
+.package-list dd { color: #b6b6b3; margin: 0 0 .6rem; }
+@media (max-width: 900px) { .platforms { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 480px) { .platforms { grid-template-columns: 1fr; } }
