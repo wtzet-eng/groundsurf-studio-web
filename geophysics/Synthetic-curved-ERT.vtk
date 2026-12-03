@@ -1,0 +1,28 @@
+# vtk DataFile Version 3.0
+Synthetic ERT with a bend, nonuniform spacing, and surveyed elevation geometry
+ASCII
+DATASET UNSTRUCTURED_GRID
+POINTS 8 double
+10 25 31
+32 25 34
+71 43 29
+92 63 35
+10 25 12
+32 25 16
+71 43 11
+92 63 10
+CELLS 4 18
+4 0 1 5 4
+3 1 2 5
+3 2 6 5
+4 2 3 7 6
+CELL_TYPES 4
+9 5 5 9
+CELL_DATA 4
+SCALARS resistivity double 1
+LOOKUP_TABLE default
+12.3456789012345 2500 -9999 660
+POINT_DATA 8
+SCALARS resistivity_nodes double
+LOOKUP_TABLE default
+15 40 410 930 19 -9999 600 770

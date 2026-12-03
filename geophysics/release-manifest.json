@@ -1,0 +1,88 @@
+{
+  "format": "groundsurf-release-v1",
+  "version": "0.12.0-preview.3.4.1",
+  "commit": "6f71336666191d6a882c46862d7ad84abbe99429",
+  "scope": "Public offline browser edition; original scientific engines preserved; primary Geophysics navigation; desktop packages pending platform qualification.",
+  "artifacts": [
+    {
+      "name": "DATA-NOTICES.txt",
+      "bytes": 717,
+      "sha256": "0a293f6b2774a801f0bf8ff4cd92629ad379f5d8aafe54d3f8ca592693fab02f"
+    },
+    {
+      "name": "ERT-alternative.png",
+      "bytes": 187829,
+      "sha256": "615d260cba67a04561a19e3564da3e0ccc8475448b6fea9398d9b6064c904de9"
+    },
+    {
+      "name": "GroundSurf-Studio-0.12.0-preview3.4.1-PORTABLE-OFFLINE.html",
+      "bytes": 1992796,
+      "sha256": "ca7f6bef7c53dc4df9893f60ce70594dd2c1ceb084f3205ec4133954f943cdfc"
+    },
+    {
+      "name": "LICENSE-GROUNDSURF.txt",
+      "bytes": 1743,
+      "sha256": "a017b2637c806d9189bc0d3c4ffd87f60b476e3f212768b8467712cd5a36fb2d"
+    },
+    {
+      "name": "METHODS.md",
+      "bytes": 5644,
+      "sha256": "f00cff63c46933382d1bc599d5d97f01ffa4bb1b6c5985f3ef2cbf777353ca8e"
+    },
+    {
+      "name": "Synthetic-ERT-detailed.csv",
+      "bytes": 22190,
+      "sha256": "bedd5e8a7f701a88486e875322382a0e8a75a287c110e51aa219901a1870c8f4"
+    },
+    {
+      "name": "Synthetic-ERT-terrain-project.zip",
+      "bytes": 13581,
+      "sha256": "f5c71da271ff5f3a8890cbc7beed7644ab621f84a195526d9a27a2c071605092"
+    },
+    {
+      "name": "Synthetic-GPR-detailed.csv",
+      "bytes": 211653,
+      "sha256": "117f33acdb22d5d0a27996c1235d56391a31864e7ea07bf69436eb67853fa35e"
+    },
+    {
+      "name": "Synthetic-curved-ERT-completed-project.zip",
+      "bytes": 93236,
+      "sha256": "2aebf90b3dcd090bc3380a3fede2aacf4fc7ef9787608ab64dade6d99782395a"
+    },
+    {
+      "name": "Synthetic-curved-ERT-starting-project.zip",
+      "bytes": 92399,
+      "sha256": "88ebf1e275d13525b49943405c27ccd7c3c2e789ec33ed6e0a1e4ba00703ae26"
+    },
+    {
+      "name": "Synthetic-curved-ERT.vtk",
+      "bytes": 486,
+      "sha256": "b0aefb172e13de4cfe366561b6426841b15cf3f6f547c8302c0dd0cc6dfe72af"
+    },
+    {
+      "name": "Synthetic-geophysical-workspace.zip",
+      "bytes": 90898,
+      "sha256": "e5c2c99385e33604d2f04bd8f9b08a9467dc6ad170b16641a6c43c06ae37a23e"
+    },
+    {
+      "name": "Synthetic-reviewed-control-project.zip",
+      "bytes": 11591,
+      "sha256": "e837f83b78a2fc32c640e78a88b9a5b6802d3895cb14f3fed7beb8f3154a9d16"
+    },
+    {
+      "name": "Synthetic-survey-navigation.csv",
+      "bytes": 108,
+      "sha256": "5defedce9753a249e7f103503336c4d5823c4f0b60bd430310164d12549fb94f"
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 32116,
+      "sha256": "e51e9e57ec9f6c533cc48a72a7d51b1f4e2e8b675adaeb5e093a937f38044fb6"
+    },
+    {
+      "name": "guide.html",
+      "bytes": 2593,
+      "sha256": "bb20ee7e375f501f4b90c2b314ffdf18c59526d2cca8a0ebd7a9d2aae346be63"
+    }
+  ]
+}

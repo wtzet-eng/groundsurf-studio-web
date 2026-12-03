@@ -1,0 +1,8 @@
+The bundled Stockholm example uses SGU Jordlagerföljder (CC0 1.0).
+Source: https://www.sgu.se/produkter-och-tjanster/geologiska-data/jordarter--geologiska-data/jordlagerfoljder/
+Terms: https://resource.sgu.se/dokument/produkter/jordlagerfoljder-beskrivning.pdf
+The downloadable continuity projects use synthetic demonstrations.
+
+All Structural Geology Preview downloads are synthetic teaching examples, not measured geological conditions. The thumbnail shows the actual synthetic model and cross-section produced by Studio.
+
+The new geophysical teaching examples are synthetic, including resistivity, GPR, survey navigation and alternative geological horizons. They do not represent actual measured site conditions.
