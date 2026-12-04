@@ -56,3 +56,14 @@ footer { padding: 1.25rem 0; border-top: 1px solid #494949; }
 .package-list dd { color: #b6b6b3; margin: 0 0 .6rem; }
 @media (max-width: 900px) { .platforms { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 480px) { .platforms { grid-template-columns: 1fr; } }
+
+.gs-site-tools{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.gs-theme-button{font:inherit;font-size:.95rem;background:transparent;color:inherit;border:1px solid currentColor;border-radius:.35rem;padding:.3rem .65rem;cursor:pointer}.gs-theme-button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+:root[data-appearance=light]{background:#fafaf7;color:#232820}
+[data-appearance=light] a{color:#604920}
+[data-appearance=light] .brand,[data-appearance=light] .button{color:#292a25}
+[data-appearance=light] .button:hover{background:#e8e8e1}
+[data-appearance=light] .primary:hover{background:#ead2a9}
+[data-appearance=light] .lede{color:#584522}
+[data-appearance=light] :is(.release,.quiet,figcaption,.notice,.platform small,.platform p,.platform-status,.package-list dd){color:#4d554c}
+[data-appearance=light] :is(.top,.band,.download-section,.platform,footer,figure img){border-color:#b9c1b6}
